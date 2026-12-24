@@ -7,9 +7,11 @@ You play a queen who founds a nest in a living forest, and grow it into a colony
 
 ```bash
 npm install
-npm run dev        # http://localhost:5173
-npm test           # headless simulation + view smoke tests
-npm run build      # production bundle in dist/
+npm start            # dev server on http://localhost:5173 (same as npm run dev)
+npx vite             # equivalent, runs the Vite dev server directly
+npm test             # headless simulation + view smoke tests
+npm run build        # production bundle in dist/
+npm run preview      # build, then serve dist/ on http://localhost:4173
 ```
 
 ## Controls
