@@ -45,8 +45,10 @@ src/
     colony.js   colony state, roles & job targets, squads, chambers, eggs, queen, predators,
                 storage counters (derived from real stock), events, save/load
   render/     three.js view (reads the simulation; never mutates it)
-    antModel.js procedural articulated ants: head/thorax/gaster, 6 legs, antennae, mandibles;
-                shared geometry + animation from simulation state (walk, dig, carry, attack, die)
+    antModel.js cartoon ant rigs (three.js): toon shading with ink outline, glossy eyes, segmented
+                head/thorax/gaster; jointed legs (hip yaw + knee bend) on a tripod gait; spring-driven
+                antennae; mandibles; body bob, roll on turns, acceleration pitch; grooming, digging,
+                carrying, feeding, attacking, resting, limping, dying. Shared geometry per species.
     environment.js forest: terrain + fog tint, grass (instanced), trees & roots, rocks, mushrooms,
                 flowers, leaves, sticks, berry bushes, nest entrance and spoil piles
     view.js     syncs ants, items, eggs, spiders, chambers/tunnels, storage piles, puddles, selection
@@ -96,7 +98,7 @@ Not yet built (planned for later stages):
 - Dedicated medical/waste workers; infirmary-specific care by nurses.
 - Live ambient insects and butterflies; weather effects on the ants themselves.
 - Full ant audio (footsteps, digging, combat, construction). Only notification cues and wind exist.
-- Skeletal/IK animation (legs use a procedural tripod gait with lift and swing).
+- Foot IK (legs use a tripod gait with jointed knees, not ground-locked IK).
 - Level-of-detail and instancing for thousands of ants; the current design is tested to ~130 ants.
 - Multiple save slots, and tuning of the economy through long play sessions.
 
